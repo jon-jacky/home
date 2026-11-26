@@ -32,7 +32,7 @@ the commit history.
   not memory safe! Haven’t you heard that C++ is bad? ..."*
 
   My friend in Christ, I use C++ because I’m experienced with C++, and
-  have built nontrivial stuff with in in the past, I’m familiar with the
+  have built nontrivial stuff with it in the past, I’m familiar with the
   tooling and also kinda enjoy it. It can not be overstated how
   technical this code is, it’s more than hard enough in a language I’m
   familiar with, let alone one I’d have to learn as I go. I don’t need

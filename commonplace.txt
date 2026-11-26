@@ -18,6 +18,17 @@ entries are not  near the top, but appear with older entries by the
 same author, or on  similar topics.   To find recent entries, consult
 the commit history.
 
+25 Nov 2026
+
+- Introduction by Charles W. Dunn to *Poems of the Elder Edda, 
+  Revised Edition*, translated by Patricia Terry, p. xvii (no link):
+  
+  "It is difficult now to reconstruct Norse religion -- as difficult, in fact,
+  as if a latter-day archaeologist were forced to reconstruct Christianity
+  from an excavation that yielded only a fourteenth-century crucifix, a
+  piece of Victorian stained glass, and a twentieth-centry Christmas-tree
+  light."
+  
 25 Oct 2026
 
 - Where the Wild Things Are an Economic Blessing by Riley Ober, 
