@@ -15,6 +15,47 @@ entries are not  near the top, but appear with older entries by the
 same author, or on  similar topics.   To find recent entries, consult
 the commit history.
 
+25 Nov 2026
+ 
+- https://www.marginalia.nu/log/a_141_marginalia_update/ -
+  Marginalia Search, Money, C++, Rust, AI, stuff
+
+  I’ve been experimenting with migrating the index code off Java to C++. ...
+  in general rewrites especially across language boundaries just aren’t
+  worth it and it kinda goes against my better judgement, but we’re
+  currently CPU bottlenecked ...
+  
+  I anticipate two types of people will crawl out of the woodwork. I’ll
+  address their concerns in advance.
+  
+  *“Why not Rust/Zig/Odin/${MY_HOBBY_HORSE_LANGUAGE}? C++ is
+  not memory safe! Haven’t you heard that C++ is bad? ..."*
+
+  My friend in Christ, I use C++ because I’m experienced with C++, and
+  have built nontrivial stuff with in in the past, I’m familiar with the
+  tooling and also kinda enjoy it. It can not be overstated how
+  technical this code is, it’s more than hard enough in a language I’m
+  familiar with, let alone one I’d have to learn as I go. I don’t need
+  to do it blindfolded using a dance mat in a barrel going down the
+  niagara falls for this to be difficult.
+  
+  *"${FRONTIER_MODEL} could one-shot this in less than ${TIME}!"*
+
+  Probably true? ... That said, if AI did the translation I sure as
+  heck couldnt go on to then maintain that code.
+
+  Even in the best case, this is me at the edge of my programming
+  abilities. Performance critical low level programming is hard enough
+  to wrap your head around if you were the one who designed the code,
+  let alone if it was vibe coded. I'd be on the hook for an AI
+  subscription perpetually hoping and praying the token prices wouldn't
+  ever go up. This is a nonstarter for the same reasons the search
+  engine runs on its own hardware and not in the cloud. You can't be
+  truly independent if you're subject to the whims of a landlord. ...
+
+  More on Marginalia at 13 Jun 2023 
+  and at 17 Sep 2021.
+  
 21 Jul 2026, 13 Aug 2026
 
 - https://civboot.github.io/blog/2026-07-21-fighting-ai.html -
