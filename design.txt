@@ -2225,11 +2225,16 @@ Formerly well-known examples of 1960s and 1970s design:
 
 - https://inverse.website/ - *in:verse* a poetic programming language 
 
-21 Apr 2020 and ongoing, most recent 26 Oct 2026
+21 Apr 2020 and ongoing, most recent 13 Dec 2026
 
   Designs for blogs, personal web pages, etc., most recent at the top.
   Some of these pages have changed their design so the comments here no
   longer apply.
+
+- https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/
+
+  Just a little graphics at the top, distinctive typography, content
+  body on the left with footnotes floating on the right.
 
 - https://catherineproject.org/ - Slightly oversize typography on a series 
   of panels in complementary background colors, with small graphic accents
