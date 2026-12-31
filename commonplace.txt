@@ -161,7 +161,8 @@ the commit history.
   apparatuses and contraptions of one kind or another."  
       
 15 May 2026,
-14 Jun 2026
+14 Jun 2026,
+30 Dec 2026
 
 - How to Think Like John Milton, Ch.9 in *How to Think Like a Poet*
   by Dai George, pps. 110 -- 111 (no link):
@@ -215,7 +216,21 @@ the commit history.
   the power Milton calls 'Satan', has, in the twenty-first century, finally
   conquered the world.  *Paradise Lost* is the prophetic story of how he has
   achieved his triumph.   There could be no idea less 'dead' than that."
-        
+
+- With Transition Sweet by John Kergan, review of *Paradise Lost* 
+  edited by Thomas N. Corns and David Loewenstein, in *TLS* Dec 25, 2026,
+  pps 10 - 11 (no link):
+  
+  "One of the unique selling points of the meticulous and massively 
+  informative new edition of *Paradise Lost* ... is that it gives us
+  the 1667 and 1674 texts on facing pages. ... 
+  
+  The reading experience is changed from mono to stereo.  Some will
+  find this distracting, especially given that, so often, the parallel
+  texts are the same. Yet, even when the 1674 text matches that of 1667
+  exactly, it is not identical, because it has been revised by Milton
+  without change, which is not the same as not revised. ..."
+           
 - John Basinger, 92, Who Memorized All 12 Books of 'Paradise Lost,' Dies,
   *New York Times*, Jun 13, 2026, p. A21 (no link)
   
